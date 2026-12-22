@@ -27,10 +27,10 @@ def main() -> None:
     print(ENTRY)
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
-    tmp_path = os.path.join(output_dir, ".output.txt.tmp")
+    tmp_path = os.path.join(output_dir, ".entry.txt.tmp")
     with open(tmp_path, "w", encoding="utf-8") as fh:
         fh.write(ENTRY + "\n")
-    os.replace(tmp_path, os.path.join(output_dir, "output.txt"))
+    os.replace(tmp_path, os.path.join(output_dir, "entry.txt"))
 
 
 if __name__ == "__main__":
